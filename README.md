@@ -1,5 +1,5 @@
 # prompt-engineering-examples
-Few examples on prompt engineering
+Prompt engineering techniques with practical examples for GenAI, RAG, AI agents, and Google Colab.
 
 ## Related Article
 
